@@ -21,7 +21,7 @@ export function ScrollStackItem({
   return (
     <div
       className="scroll-stack-card sticky mb-[var(--item-distance)] w-full origin-top transform-gpu backface-hidden will-change-transform [&:nth-last-child(2)]:mb-0"
-      style={{ top: `${92 + index * 22}px`, zIndex: index + 1 }}
+      style={{ top: `calc(92px + ${index} * var(--stack-distance))`, zIndex: index + 1 }}
     >
       {children}
     </div>

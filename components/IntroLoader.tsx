@@ -5,9 +5,9 @@ import styles from "./IntroLoader.module.css";
 
 const STORAGE_KEY = "portfolio-intro-seen";
 const GREETINGS = ["Hello", "Halo", "こんにちは", "Hola", "Bonjour"];
-const GREETING_MS = 950;
-const NAME_MS = 1400;
-const EXIT_MS = 950;
+const GREETING_MS = 600;
+const NAME_MS = 900;
+const EXIT_MS = 800;
 
 type Phase = "greeting" | "name" | "exit" | "done";
 

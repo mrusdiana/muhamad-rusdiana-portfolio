@@ -10,6 +10,12 @@ import { getProject, projects } from "@/data/projects";
 type ProjectPageProps = { params: Promise<{ slug: string }> };
 
 const projectThemes: Record<string, string> = {
+  karsa:
+    "[--case-bg:#e8f5f1] [--case-ink:#0f3a33] [--case-accent:#0f7a6c] dark:[--case-bg:#12322e] dark:[--case-ink:#ecfbf7] dark:[--case-accent:#5fd1bd]",
+  heliozstore:
+    "[--case-bg:#0b1529] [--case-ink:#eef4ff] [--case-accent:#4f8ff7]",
+  "kaidou-gakuin":
+    "[--case-bg:#fdeeed] [--case-ink:#4a1414] [--case-accent:#c1121f] dark:[--case-bg:#2e1719] dark:[--case-ink:#fff4f4] dark:[--case-accent:#ff8a8f]",
   dolan:
     "[--case-bg:#eef5ff] [--case-ink:#142a46] [--case-accent:#4f8fdc] dark:[--case-bg:#142235] dark:[--case-ink:#f4f8ff] dark:[--case-accent:#83b6ff]",
   berybox:
