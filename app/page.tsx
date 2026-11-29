@@ -59,6 +59,16 @@ import {
   SiJest,
   SiJavascript,
   SiApollographql,
+  SiAngular,
+  SiDocker,
+  SiGin,
+  SiGithubactions,
+  SiGo,
+  SiLaravel,
+  SiMysql,
+  SiPhp,
+  SiPinia,
+  SiVuedotjs,
   SiJsonwebtokens,
   SiMongodb,
   SiLeaflet,
@@ -150,12 +160,21 @@ const skillGroups = {
     { name: "Bootstrap", icon: SiBootstrap, color: "#7952b3" },
     { name: "DaisyUI", icon: SiDaisyui, color: "#6b57ba" },
     { name: "EJS", icon: SiEjs, color: "#a91e50" },
+    { name: "Vue.js", icon: SiVuedotjs, color: "#42b883" },
+    { name: "Angular", icon: SiAngular, color: "#dd0031" },
     { name: "Redux Toolkit", icon: SiRedux, color: "#764abc" },
+    { name: "Pinia", icon: SiPinia, color: "#e1a52f" },
     { name: "Motion", icon: SiFramer, color: "#7b3fe4" },
   ],
   "Backend & APIs": [
     { name: "Node.js", icon: SiNodedotjs, color: "#3c873a" },
     { name: "Express", icon: SiExpress, color: "#111111" },
+    { name: "PHP", icon: SiPhp, color: "#777bb4" },
+    { name: "Laravel", icon: SiLaravel, color: "#ff2d20" },
+    { name: "Go", icon: SiGo, color: "#00add8" },
+    { name: "Gin", icon: SiGin, color: "#008ecf" },
+    { name: "GORM", icon: SiGo, color: "#00add8" },
+    { name: "Sanctum", icon: SiLaravel, color: "#ff2d20" },
     { name: "GraphQL", icon: SiGraphql, color: "#e10098" },
     { name: "Apollo Server", icon: SiApollographql, color: "#311c87" },
     { name: "REST API", icon: SiExpress, color: "#34495e" },
@@ -167,6 +186,7 @@ const skillGroups = {
   ],
   "Data & Storage": [
     { name: "PostgreSQL", icon: SiPostgresql, color: "#4169e1" },
+    { name: "MySQL", icon: SiMysql, color: "#00758f" },
     { name: "MongoDB", icon: SiMongodb, color: "#47a248" },
     { name: "Redis", icon: SiRedis, color: "#ff4438" },
     { name: "Supabase", icon: SiSupabase, color: "#16875d" },
@@ -184,6 +204,8 @@ const skillGroups = {
     { name: "Midtrans", icon: FaCreditCard, color: "#1684c7" },
   ],
   "Cloud & Deployment": [
+    { name: "Docker", icon: SiDocker, color: "#1d63ed" },
+    { name: "GitHub Actions (CI/CD)", icon: SiGithubactions, color: "#2088ff" },
     { name: "AWS EC2", icon: FaAws, color: "#ff9900" },
     { name: "Cloudflare", icon: SiCloudflare, color: "#f38020" },
     { name: "Vercel", icon: SiVercel, color: "#111111" },
@@ -192,6 +214,7 @@ const skillGroups = {
     { name: "Vite", icon: SiVite, color: "#646cff" },
     { name: "Jest", icon: SiJest, color: "#c21325" },
     { name: "Supertest", icon: FaFlask, color: "#3f8a69" },
+    { name: "PHPUnit", icon: SiPhp, color: "#3c9cd7" },
     { name: "Git", icon: SiGit, color: "#f05032" },
     { name: "GitHub", icon: SiGithub, color: "#181717" },
   ],
@@ -205,20 +228,28 @@ const featuredSkillOrder = [
   "TypeScript",
   "JavaScript",
   "React",
-  "Next.js",
   "Node.js",
+  "Next.js",
   "PostgreSQL",
+  "MySQL",
+  "Docker",
   "Express",
   "Tailwind CSS",
   "REST API",
   "Git",
+  "PHP",
+  "Laravel",
+  "Go",
+  "Vue.js",
+  "Angular",
   "AWS EC2",
+  "GitHub Actions (CI/CD)",
   "MongoDB",
   "HTML",
   "CSS",
   "Vite",
-  "Zod",
   "Redis",
+  "Zod",
   "React Native",
   "Expo",
   "GraphQL",
@@ -228,10 +259,15 @@ const featuredSkillOrder = [
   "Gemini API",
   "Supabase",
   "Redux Toolkit",
+  "Pinia",
+  "Gin",
+  "GORM",
   "Cloudflare",
   "Jest",
+  "PHPUnit",
   "Sequelize",
   "JWT",
+  "Sanctum",
   "Apollo Client",
   "Apollo Server",
   "Axios",
@@ -357,6 +393,14 @@ const projectTechIcons: Record<string, IconType> = {
   "Apollo Client": SiApollographql,
   GraphQL: SiGraphql,
   Redis: SiRedis,
+  Go: SiGo,
+  "Vue.js": SiVuedotjs,
+  MySQL: SiMysql,
+  Docker: SiDocker,
+  "GitHub Actions": SiGithubactions,
+  Laravel: SiLaravel,
+  PHP: SiPhp,
+  Angular: SiAngular,
 };
 
 function Mark() {
@@ -884,7 +928,8 @@ function ProjectsSection() {
             </h2>
           </div>
           <p>
-            Five web and mobile applications covering travel, community reuse,
+            Eight web and mobile applications covering hiring, e-commerce,
+            education management, travel, community reuse,
             entertainment, commerce, and social media.
           </p>
         </header>
@@ -919,7 +964,7 @@ function ProjectsSection() {
         <ScrollStack
           className="project-list"
           itemDistance={88}
-          itemStackDistance={22}
+          itemStackDistance={10}
           baseScale={0.89}
         >
           {projects.map((project, index) => (
@@ -942,7 +987,7 @@ function ProjectsSection() {
                       <span className="mobile-preview-bar" aria-hidden="true" />
                     </div>
                     <span className="project-visual-index">
-                      Project {project.number} / 05
+                      Project {project.number} / {String(projects.length).padStart(2, "0")}
                     </span>
                     <div className="project-visual-actions">
                       <button
@@ -974,7 +1019,7 @@ function ProjectsSection() {
                       </a>
                     </div>
                   </div>
-                ) : project.image && project.href ? (
+                ) : project.image ? (
                   <div className="project-card-visual project-visual">
                     <Image
                       src={project.image}
@@ -983,7 +1028,7 @@ function ProjectsSection() {
                       sizes="(max-width: 767px) 94vw, 55vw"
                     />
                     <span className="project-visual-index">
-                      Project {project.number} / 05
+                      Project {project.number} / {String(projects.length).padStart(2, "0")}
                     </span>
                     <div className="project-visual-actions">
                       {project.demoId && (
@@ -1006,15 +1051,18 @@ function ProjectsSection() {
                           View demo
                         </button>
                       )}
-                      <a
-                        className="live-preview"
-                        href={project.href}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`Open ${project.name} live project`}
-                      >
-                        View live <ArrowUpRight aria-hidden="true" size={16} />
-                      </a>
+                      {project.href && (
+                        <a
+                          className="live-preview"
+                          href={project.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label={`Open ${project.name} live project`}
+                        >
+                          View live{" "}
+                          <ArrowUpRight aria-hidden="true" size={16} />
+                        </a>
+                      )}
                     </div>
                   </div>
                 ) : (
@@ -1038,7 +1086,7 @@ function ProjectsSection() {
                       </div>
                     </div>
                     <span className="project-visual-index">
-                      Project {project.number} / 05
+                      Project {project.number} / {String(projects.length).padStart(2, "0")}
                     </span>
                     <span className="mobile-project-label">
                       React Native · Expo

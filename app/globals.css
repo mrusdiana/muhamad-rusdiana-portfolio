@@ -7123,3 +7123,50 @@ html[data-theme="dark"] .quick-actions-link > svg {
     padding: clamp(12px, 1.9vh, 16px) 22px;
   }
 }
+
+/* Card themes for the newer projects, taken from each app's own palette. */
+.project-list .project-card--karsa {
+  --card-bg: #e4f3ef;
+  --card-ink: #0f3a33;
+  --card-muted: rgba(15, 58, 51, 0.68);
+  --card-accent: #0f7a6c;
+  --card-accent-ink: #fff;
+  --card-chip: rgba(15, 122, 108, 0.1);
+}
+.project-list .project-card--heliozstore {
+  --card-bg: #0e1a33;
+  --card-ink: #eef4ff;
+  --card-muted: rgba(238, 244, 255, 0.7);
+  --card-accent: #3b82f6;
+  --card-accent-ink: #fff;
+  --card-chip: rgba(59, 130, 246, 0.16);
+}
+.project-list .project-card--kaidou-gakuin {
+  --card-bg: #fdeceb;
+  --card-ink: #4a1414;
+  --card-muted: rgba(74, 20, 20, 0.68);
+  --card-accent: #c1121f;
+  --card-accent-ink: #fff;
+  --card-chip: rgba(193, 18, 31, 0.09);
+}
+html[data-theme="dark"] .project-list .project-card--karsa {
+  --card-bg: #12322e;
+  --card-ink: #ecfbf7;
+  --card-muted: rgba(236, 251, 247, 0.72);
+  --card-accent: #5fd1bd;
+  --card-accent-ink: #0d2d28;
+  --card-chip: rgba(95, 209, 189, 0.14);
+}
+html[data-theme="dark"] .project-list .project-card--heliozstore {
+  --card-bg: #111e3b;
+  --card-accent: #6aa5ff;
+  --card-accent-ink: #0b1426;
+}
+html[data-theme="dark"] .project-list .project-card--kaidou-gakuin {
+  --card-bg: #351a1d;
+  --card-ink: #fff4f4;
+  --card-muted: rgba(255, 244, 244, 0.72);
+  --card-accent: #ff8a8f;
+  --card-accent-ink: #3a1214;
+  --card-chip: rgba(255, 138, 143, 0.14);
+}
